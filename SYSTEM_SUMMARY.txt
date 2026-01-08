@@ -1,0 +1,44 @@
+SISTEMA DE PENSIONES - RESUMEN DE FUNCIONALIDADES
+
+✅ IMPLEMENTADO:
+
+1. LISTA DE TRABAJADORES (/dashboard/trabajadores)
+   - Muestra: Número, Nombre, Pensionada, Banco, Cuenta y CLABE de la pensionada
+   - Botón "Editar" para modificar trabajadores existentes
+   - Buscador por nombre o número
+   - Diálogo de edición con todos los campos
+
+2. CREAR PENSIÓN (/dashboard/pension)
+   - Formulario para registrar pagos de pensión
+   - Selección de trabajador y pensionada
+   - Múltiples percepciones
+   - Campo de observaciones
+
+3. HISTORIAL (/dashboard/historial)
+   - Tabla completa de pagos registrados
+   - Filtros por fecha y búsqueda
+   - Botón "Ver Resumen" que redirige a /dashboard/resumen?worker=XX
+
+4. RESUMEN (/dashboard/resumen) 
+   - Búsqueda de trabajador por número
+   - Muestra información del trabajador Y pensionada
+   - Filtro por rango de fechas (inicio y fin)
+   - Tabla de pagos con el total
+   - Botón de comprobante individual por cada pago (icono de documento)
+   - Botones de Imprimir y Descargar resumen completo
+
+5. COMPROBANTES
+   - Comprobante individual: Dividido en 2 mitades con línea de corte
+     * Una para la pensionada
+     * Una para la empresa
+     * Muestra: Trabajador, Pensionada, Banco, Cuenta, CLABE, Percepciones
+   
+   - Resumen de pagos: Dividido en 2 mitades con línea de corte
+     * Muestra periodo de fechas
+     * Tabla de pagos con total
+     * Datos completos del trabajador y pensionada
+
+NAVEGACIÓN:
+- Pensión → Al crear pago → No redirige (se mantiene en la misma página)
+- Historial → Botón "Ver Resumen" → Redirige a /dashboard/resumen?worker=XX
+- Resumen → Busca automáticamente al trabajador desde la URL
